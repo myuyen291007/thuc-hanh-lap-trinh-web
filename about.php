@@ -8,6 +8,7 @@
     <h1>Giới thiệu bản thân</h1>
     <ul>
         <li><strong>Họ và tên:</strong> Nguyễn Mỹ Uyên</li>
+        <li><strong>Lớp: </strong> CNTTD2025B </li>
         <li><strong>Môn học:</strong> Lập trình Web </li>
     </ul>
 
